@@ -24,7 +24,7 @@ mongoose.connection.on('disconnected', () => {
 });
 
 if (process.platform === 'win32') {
-    const rl = readline.createInterface({
+    const rl = readLine.createInterface({
       input: process.stdin,
       output: process.stdout
     });
@@ -61,4 +61,4 @@ process.on('SIGTERM', () => {
 
 connect();
 
-require('./models/travlr');
+require("./models/travlr");
