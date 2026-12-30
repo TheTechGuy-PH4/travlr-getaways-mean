@@ -10,3 +10,17 @@ CAPTURE_DOCS=1 npm run test:e2e
 ```
 
 The public home, catalog and detail pages, administrator catalog and editor, and 390-pixel mobile catalog/administrator views are captured here as PNG files. GitHub Actions also retains them in its `browser-evidence` artifact. Screenshots establish what was rendered for those scenarios, not exhaustive accessibility or cross-browser certification.
+
+## Captured views
+
+| View | Image |
+|---|---|
+| Public home | [public-home.png](public-home.png) |
+| Searchable catalog | [public-catalog.png](public-catalog.png) |
+| Trip details | [public-trip.png](public-trip.png) |
+| Administrator catalog | [admin-catalog.png](admin-catalog.png) |
+| Add-trip editor | [admin-editor.png](admin-editor.png) |
+| Mobile public catalog | [mobile-catalog.png](mobile-catalog.png) |
+| Mobile administrator catalog | [mobile-admin.png](mobile-admin.png) |
+
+Source: [passing run 52686159128](https://github.com/TheTechGuy-PH4/CS465-Full-Stack-Dev/actions/runs/52686159128), application commit `f465106200762cc478935d832862b9940a4e32b9`. The images were retrieved from GitHub Actions and committed unchanged. Hashes and viewport information are in [SCREENSHOT_PROVENANCE.json](../SCREENSHOT_PROVENANCE.json).

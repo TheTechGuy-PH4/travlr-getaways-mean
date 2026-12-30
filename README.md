@@ -15,7 +15,13 @@ This is a **catalog demonstration**. It does not book travel, process payments, 
 
 ## Preview
 
-Browser screenshots are captured from the running application using the repository's automated desktop and mobile workflows. See [screenshots and capture instructions](docs/screenshots/README.md).
+The running public catalog and administrator workspace, captured by the passing browser checks:
+
+![Public travel catalog](docs/screenshots/public-catalog.png)
+
+![Administrator trip management](docs/screenshots/admin-catalog.png)
+
+[Home, trip detail, editor and mobile screenshots](docs/screenshots/README.md) · [Passing validation run](https://github.com/TheTechGuy-PH4/CS465-Full-Stack-Dev/actions/runs/52686159128)
 
 ## Run locally
 

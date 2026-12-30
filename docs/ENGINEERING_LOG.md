@@ -15,3 +15,13 @@
 - Proposed repository name: `travlr-getaways-mean`; visibility stays private.
 
 CI evidence and screenshot provenance are recorded after the remote checks complete.
+
+## Completed remote application validation
+
+- Application commit: `f465106200762cc478935d832862b9940a4e32b9`.
+- [GitHub Actions run 52686159128](https://github.com/TheTechGuy-PH4/CS465-Full-Stack-Dev/actions/runs/52686159128): success.
+- All 24 API checks passed against the default MongoDB 8.3.16; all five Playwright browser workflows passed.
+- Locked server/frontend installs, production advisory scans, original preservation and Angular build passed.
+- Retrieved seven unaltered browser screenshots from artifact `18214670287`; desktop and mobile screens were visually inspected.
+- Added README previews and machine-readable validation/screenshot provenance. No application source changed after the passing application run.
+- Original main history remains the ancestor of the maintained branch; repository visibility is unchanged.

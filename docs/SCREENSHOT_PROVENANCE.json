@@ -1,0 +1,109 @@
+{
+  "source_commit": "f465106200762cc478935d832862b9940a4e32b9",
+  "workflow_run_id": 52686159128,
+  "artifact_id": 18214670287,
+  "artifact_sha256": "4b394006c4af4f3c72149656e817ea1aa2ccb2e5c01aa79d48575c098c089567",
+  "browser": "Playwright Chromium 161.0.8219.4",
+  "generated_by": "test/browser/application.spec.js with CAPTURE_DOCS=1",
+  "images_altered": false,
+  "screenshots": [
+    {
+      "path": "docs/screenshots/admin-catalog.png",
+      "bytes": 485107,
+      "sha256": "2aa8c5712ead435f6fe32f202ea7e3663b1774f60be4aa2ac8259192047c346d",
+      "dimensions": [
+        1440,
+        1054
+      ],
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "full_page": true
+    },
+    {
+      "path": "docs/screenshots/admin-editor.png",
+      "bytes": 79336,
+      "sha256": "f17d894fca51321f27392698389d7eaddb50336015746be9daa72e26e6d7a62a",
+      "dimensions": [
+        1440,
+        1192
+      ],
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "full_page": true
+    },
+    {
+      "path": "docs/screenshots/mobile-admin.png",
+      "bytes": 518756,
+      "sha256": "91615c8c95250c3ae01bdae9c91330c563e9afba8e2d3393687e4a6a5dcb2ed1",
+      "dimensions": [
+        390,
+        2358
+      ],
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "full_page": true
+    },
+    {
+      "path": "docs/screenshots/mobile-catalog.png",
+      "bytes": 559591,
+      "sha256": "8033fbf4249e26ea03dc07f8947878f249d1a047842c488e23b65e879cc33e7d",
+      "dimensions": [
+        390,
+        2492
+      ],
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "full_page": true
+    },
+    {
+      "path": "docs/screenshots/public-catalog.png",
+      "bytes": 543033,
+      "sha256": "434c3801d98cd6d05f3c3002bbb210b2442f302146e2cafadca6aa677c519f39",
+      "dimensions": [
+        1440,
+        1201
+      ],
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "full_page": true
+    },
+    {
+      "path": "docs/screenshots/public-home.png",
+      "bytes": 1214734,
+      "sha256": "e7206497898b2b716c285b0d5fd3298b5cd57a47db50a8eadc5e72b558cac089",
+      "dimensions": [
+        1440,
+        1880
+      ],
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "full_page": true
+    },
+    {
+      "path": "docs/screenshots/public-trip.png",
+      "bytes": 525600,
+      "sha256": "33ea3cf3925c63405b3e39841c58b29c4971beec0848fb51f5155e180fd52d1d",
+      "dimensions": [
+        1440,
+        1000
+      ],
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "full_page": true
+    }
+  ]
+}
