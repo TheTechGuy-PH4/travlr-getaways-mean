@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If discussing this educational software, identify both the original coursework and the later maintained edition."
+type: software
+title: "Travlr Getaways — Full-Stack Travel Catalog"
+authors:
+  - family-names: Hogan
+    given-names: Phillip
+version: 1.0.0
+date-released: 2026-12-29
+repository-code: "https://github.com/TheTechGuy-PH4/CS465-Full-Stack-Dev"
+abstract: "A maintained MEAN travel catalog derived from undergraduate CS465 coursework, with preserved original artifacts and tested public and administrator workflows."

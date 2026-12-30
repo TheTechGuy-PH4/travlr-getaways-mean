@@ -1,32 +1,38 @@
 {
-  "name": "travlr",
+  "name": "travlr-getaways-mean",
   "version": "1.0.0",
-  "description": "Travlr Getaways",
-  "author": "SNHU PH <Phillip.Hogan@snhu.edu>",
   "private": true,
+  "description": "Coursework-derived MEAN travel catalog and administration application",
+  "engines": {
+    "node": ">=24.15.0 <25"
+  },
   "scripts": {
-    "start": "node ./bin/www",
-    "dev": "nodemon ./bin/www"
+    "start": "node bin/www.js",
+    "dev": "node --watch bin/www.js",
+    "setup:env": "node scripts/setup-env.js",
+    "seed": "node scripts/seed.js",
+    "admin:create": "node scripts/create-admin.js",
+    "build:admin": "npm --prefix app_admin run build",
+    "build": "npm run build:admin",
+    "test": "node --test --test-concurrency=1 test/api.test.js",
+    "test:e2e": "playwright test",
+    "audit:originals": "python3 scripts/audit_originals.py",
+    "test:all": "npm test && npm run build:admin && npm run test:e2e",
+    "demo": "node scripts/demo.js"
   },
   "dependencies": {
-    "cookie-parser": "~1.4.4",
-    "crypto": "^1.0.1",
-    "debug": "~2.6.9",
-    "dotenv": "^16.0.3",
-    "express": "^4.18.2",
-    "express-jwt": "^8.4.1",
-    "hbs": "~4.0.4",
-    "http-errors": "~1.6.3",
-    "jsonwebtoken": "^9.0.0",
-    "mongoose": "^5.9.1",
-    "morgan": "~1.9.1",
-    "nodemon": "^2.0.21",
-    "passport": "^0.6.0",
-    "passport-local": "^1.0.0",
-    "request": "^2.88.2"
+    "cors": "2.8.6",
+    "dotenv": "18.0.10",
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.6",
+    "helmet": "9.0.0",
+    "jsonwebtoken": "9.0.3",
+    "mongoose": "9.14.1",
+    "zod": "4.6.7",
+    "handlebars": "4.7.10"
   },
   "devDependencies": {
-    "hbs": "^4.2.0",
-    "seedgoose": "^2.0.2"
+    "@playwright/test": "1.66.1",
+    "mongodb-memory-server": "12.1.0"
   }
 }

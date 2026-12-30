@@ -1,0 +1,7 @@
+<div class="trip-grid">
+{{#each trips}}
+  <article class="trip-card"><a class="card-image" href="/travel/{{code}}"><img src="/images/{{image}}" alt="Sample scenery for {{name}}" loading="lazy"></a><div class="card-copy"><div class="eyebrow">SAMPLE ITINERARY · {{length}}</div><h3><a href="/travel/{{code}}">{{name}}</a></h3><p class="resort">{{resort}}</p><p class="description">{{description}}</p><div class="card-bottom"><div><span class="price">{{money perPerson}}</span><span class="small"> / person · sample price</span></div><a class="text-link" href="/travel/{{code}}">View trip <span aria-hidden="true">→</span></a></div></div></article>
+{{else}}
+  <div class="empty"><h3>No matching trips</h3><p>Try another search, or return to the complete sample catalog.</p><a href="/travel">Show all trips</a></div>
+{{/each}}
+</div>

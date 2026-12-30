@@ -1,0 +1,52 @@
+name: Application and preservation checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  application:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MONGOMS_VERSION: 8.3.16
+      NG_BUILD_MAX_WORKERS: 2
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24.24.0
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            app_admin/package-lock.json
+      - name: Install locked server and administrator dependencies
+        run: |
+          npm ci
+          npm --prefix app_admin ci
+      - name: Verify original coursework bytes
+        run: npm run audit:originals
+      - name: Check production dependency advisories
+        run: |
+          npm audit --omit=dev --audit-level=high
+          npm --prefix app_admin audit --omit=dev --audit-level=high
+      - name: Exercise API against disposable MongoDB
+        run: npm test
+      - name: Build Angular administrator application
+        run: npm run build:admin
+      - name: Install Chromium for browser checks
+        run: npx playwright install --with-deps chromium
+      - name: Exercise desktop and mobile workflows and capture screenshots
+        run: npm run test:e2e
+        env:
+          CAPTURE_DOCS: '1'
+      - name: Retain browser evidence
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: browser-evidence
+          path: |
+            docs/screenshots/*.png
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 14

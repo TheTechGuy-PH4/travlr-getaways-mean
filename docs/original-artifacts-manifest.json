@@ -1,0 +1,1034 @@
+{
+  "source_commit": "f67660cb7170e2617148e9d0814f14cd28480824",
+  "files": [
+    {
+      "path": ".gitignore",
+      "preserved_path": "archive/coursework/.gitignore",
+      "bytes": 1040,
+      "sha256": "f5a8f87cfeb160e148903787e75028ab22837baf1244ff7e301013075e7f9dcb",
+      "git_blob": "d4f8631673857cdb4621e79a840df7f5a6caa4cd"
+    },
+    {
+      "path": ".seedgooserc.js",
+      "preserved_path": "archive/coursework/.seedgooserc.js",
+      "bytes": 164,
+      "sha256": "9d5c3285825d98b4987dea9c3d16f622f3cbd41e3f1047e0ae47abdb042e6922",
+      "git_blob": "c4e0eea4ae9a99c71609f61914bd71a6c27cd2c7"
+    },
+    {
+      "path": "README.md",
+      "preserved_path": "archive/coursework/README.md",
+      "bytes": 1797,
+      "sha256": "71b67cf2e52356cd7647e0422852babd3cf44885faa7c9785ee20cc73eab7395",
+      "git_blob": "5c8de60a27122d7d377b820854f58249ab05af16"
+    },
+    {
+      "path": "app.js",
+      "preserved_path": "archive/coursework/app.js",
+      "bytes": 2147,
+      "sha256": "196b4306efc16a5dca3b82e810ebf110d71966223528a368ea016a9cdf972cf1",
+      "git_blob": "d505a70c96463c095929880c802912f66ed85ba9"
+    },
+    {
+      "path": "app_admin/.editorconfig",
+      "preserved_path": "archive/coursework/app_admin/.editorconfig",
+      "bytes": 245,
+      "sha256": "3970ce473928bdf945236b8aa6c7cbf6b0022f5ce379b7b0ba8e7343d8fec451",
+      "git_blob": "6e87a003da89defd554080af5af93600cc9f91fe"
+    },
+    {
+      "path": "app_admin/.gitignore",
+      "preserved_path": "archive/coursework/app_admin/.gitignore",
+      "bytes": 503,
+      "sha256": "40295e4ab26a0d6bdb4d565dd027abff43b606f7b2490a47b0a7e839067fc6f4",
+      "git_blob": "ee5c9d8336b76b3bb5658d0888bdec86eb7b0990"
+    },
+    {
+      "path": "app_admin/README.md",
+      "preserved_path": "archive/coursework/app_admin/README.md",
+      "bytes": 1028,
+      "sha256": "5d606ab8643385c9fab4cbfbca5a59828be973fd315d3ab74c1e5c990cb62c92",
+      "git_blob": "3b71dfbe4bee77c8f5d4c3b6cb655c1707ee8bfc"
+    },
+    {
+      "path": "app_admin/angular.json",
+      "preserved_path": "archive/coursework/app_admin/angular.json",
+      "bytes": 4158,
+      "sha256": "c27b3f741e5844c87da346bd33bd3dc567037d3d0071ff9d17d7b02186b82da2",
+      "git_blob": "f1fdcb3795d1857b659d76daa31debed5efc05b7"
+    },
+    {
+      "path": "app_admin/e2e/protractor.conf.js",
+      "preserved_path": "archive/coursework/app_admin/e2e/protractor.conf.js",
+      "bytes": 752,
+      "sha256": "f9408b90f14de03fdeb1e6b60b3724b3860e42390fab22f8cc6660d20ae6e66e",
+      "git_blob": "86776a391a5b48b32506eb0fa62b15ed6c926b69"
+    },
+    {
+      "path": "app_admin/e2e/src/app.e2e-spec.ts",
+      "preserved_path": "archive/coursework/app_admin/e2e/src/app.e2e-spec.ts",
+      "bytes": 308,
+      "sha256": "c573f18bfa71fe2568f050dc91b216f28ca7181ffffe631795d648cfe58bf045",
+      "git_blob": "a9aaf53049847414fd7fbb6db52f666be65c5913"
+    },
+    {
+      "path": "app_admin/e2e/src/app.po.ts",
+      "preserved_path": "archive/coursework/app_admin/e2e/src/app.po.ts",
+      "bytes": 208,
+      "sha256": "97b2b250fc61e3e48fe7b314553d1f0880b0d287758d6ab6d1dfb1801c107bcd",
+      "git_blob": "82ea75ba504ab2726e4bd08d89e69e99b7a711ba"
+    },
+    {
+      "path": "app_admin/e2e/tsconfig.e2e.json",
+      "preserved_path": "archive/coursework/app_admin/e2e/tsconfig.e2e.json",
+      "bytes": 213,
+      "sha256": "dc823336a6ed4b7736d57a48023db406c8cf08f1590eba31e42a99147ba1c3bf",
+      "git_blob": "a6dd6220282460dae17d69fc030b94ab1e81d960"
+    },
+    {
+      "path": "app_admin/package-lock.json",
+      "preserved_path": "archive/coursework/app_admin/package-lock.json",
+      "bytes": 463414,
+      "sha256": "f425d32509aeb9dd71fb80765acc27b06b2417ad8de94e848b4d0e89f28924fa",
+      "git_blob": "46bd2534980ffc290fcb4cb137be76678158c469"
+    },
+    {
+      "path": "app_admin/package.json",
+      "preserved_path": "archive/coursework/app_admin/package.json",
+      "bytes": 1318,
+      "sha256": "0b97021cdf4d8e85766eff739b5ee7feebe805d804e9b9adfed5e3fbda6cf7c7",
+      "git_blob": "d957603cf546bd19fc1225a0d0910de0e3159609"
+    },
+    {
+      "path": "app_admin/src/app/add-trip/add-trip.component.css",
+      "preserved_path": "archive/coursework/app_admin/src/app/add-trip/add-trip.component.css",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "app_admin/src/app/add-trip/add-trip.component.html",
+      "preserved_path": "archive/coursework/app_admin/src/app/add-trip/add-trip.component.html",
+      "bytes": 3144,
+      "sha256": "2ef94a141b2c718c6bcf9b015f2779c4a71550fae0be10274c9b8032ecdbdf7d",
+      "git_blob": "75d1f5d9faf92fd2660f2a902699a61f51f14f3e"
+    },
+    {
+      "path": "app_admin/src/app/add-trip/add-trip.component.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/add-trip/add-trip.component.ts",
+      "bytes": 1332,
+      "sha256": "a1a165538b078ac6ae8525ab8079f7476a38e0d758e14ad68b701884dd08aa1d",
+      "git_blob": "633337d126ef089feb6e59248f6e327594740bc2"
+    },
+    {
+      "path": "app_admin/src/app/app-router.module.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/app-router.module.ts",
+      "bytes": 860,
+      "sha256": "87317616fef4ba66eb1c9ea6c9ad2b084c0e99e4c2660fc385410e81782aee51",
+      "git_blob": "11bd6dfde0db29eebdcf987c8ce708dbbac2670f"
+    },
+    {
+      "path": "app_admin/src/app/app.component.css",
+      "preserved_path": "archive/coursework/app_admin/src/app/app.component.css",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "app_admin/src/app/app.component.html",
+      "preserved_path": "archive/coursework/app_admin/src/app/app.component.html",
+      "bytes": 239,
+      "sha256": "b8a6353748e459b536d597c75555867941e033f70fefe43f1a0838249bfa089d",
+      "git_blob": "0a094b177e9d650ac6e360f9a275751126e13b2a"
+    },
+    {
+      "path": "app_admin/src/app/app.component.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/app.component.ts",
+      "bytes": 218,
+      "sha256": "df47bb39ec284b290424871a4462db1c4eadcc88b08eff4e8e5d7bb18d7c507d",
+      "git_blob": "9f5fb1cbfd888f91f4d58b2d351f467e612df9ad"
+    },
+    {
+      "path": "app_admin/src/app/app.module.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/app.module.ts",
+      "bytes": 1258,
+      "sha256": "5f5c09a6ace4a3d0ff769a59ce8b07a04072e886fbd4e6915f0aacb8850d405e",
+      "git_blob": "2ea744b0e41032334cc66d0fdfaa6f202368df30"
+    },
+    {
+      "path": "app_admin/src/app/data/trips.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/data/trips.ts",
+      "bytes": 2063,
+      "sha256": "5b1e0c44914720685c559b15b9e52a1205f054a0aeb98fe088451cf3246cdf74",
+      "git_blob": "fcb6ec16226b92f3ac3f576bffd9c8ddb45ed877"
+    },
+    {
+      "path": "app_admin/src/app/edit-trip/edit-trip.component.css",
+      "preserved_path": "archive/coursework/app_admin/src/app/edit-trip/edit-trip.component.css",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "app_admin/src/app/edit-trip/edit-trip.component.html",
+      "preserved_path": "archive/coursework/app_admin/src/app/edit-trip/edit-trip.component.html",
+      "bytes": 3146,
+      "sha256": "de537f2ab2eb0e5103040d214322047a5aa77675efdfc5593d0b135c8ff0920b",
+      "git_blob": "a97b7d12faddcc9d9e0eb1d67a16cc06696f9caf"
+    },
+    {
+      "path": "app_admin/src/app/edit-trip/edit-trip.component.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/edit-trip/edit-trip.component.ts",
+      "bytes": 2002,
+      "sha256": "2b16a9b798297bb60ea2644a088a316890c2ac453721ee17bef5915d837e91cf",
+      "git_blob": "8a5bbc16dc093b7368784126bccc6ae23fee1bf6"
+    },
+    {
+      "path": "app_admin/src/app/home/home.component.css",
+      "preserved_path": "archive/coursework/app_admin/src/app/home/home.component.css",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "app_admin/src/app/home/home.component.html",
+      "preserved_path": "archive/coursework/app_admin/src/app/home/home.component.html",
+      "bytes": 97,
+      "sha256": "cb48b2f812292ecc67801d270d14e681dbdb774bbf23b5d29fbabed204f39c09",
+      "git_blob": "73beff792c254cf5751c09468c6bef1fe59c9053"
+    },
+    {
+      "path": "app_admin/src/app/home/home.component.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/home/home.component.ts",
+      "bytes": 460,
+      "sha256": "47db3f2a4f49a91a8fd128bd1597f88d31d56a89c4152d06ae312205d0d21954",
+      "git_blob": "010eef0d8018876f1a51f86aa6292c512764ebf1"
+    },
+    {
+      "path": "app_admin/src/app/login/login.component.css",
+      "preserved_path": "archive/coursework/app_admin/src/app/login/login.component.css",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "app_admin/src/app/login/login.component.html",
+      "preserved_path": "archive/coursework/app_admin/src/app/login/login.component.html",
+      "bytes": 796,
+      "sha256": "1ce2544c6e550c12836dc5f89b4505ad4ef3950207ef230bd97c630d3b84be0f",
+      "git_blob": "abdd225bcc6aff80b8ab888ad6dcfbf0f5f19e74"
+    },
+    {
+      "path": "app_admin/src/app/login/login.component.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/login/login.component.ts",
+      "bytes": 1035,
+      "sha256": "58660e342de96bcfa92424664e7201d51a3e457f024a9745e021f8a4d3e501a5",
+      "git_blob": "95463dddba20eedb01c1f77ec6a16af4949ba1f6"
+    },
+    {
+      "path": "app_admin/src/app/models/authresponse.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/models/authresponse.ts",
+      "bytes": 49,
+      "sha256": "6083d4263aeb9ab72282f3d0ac220bc5099e5b9bef3f07d86185d493af22547f",
+      "git_blob": "cf1344e0fcd0d8366c5f4f5bd8b0d971d3cb8886"
+    },
+    {
+      "path": "app_admin/src/app/models/trip.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/models/trip.ts",
+      "bytes": 237,
+      "sha256": "afa7921f938fb1418f45e6d8880f58b2e4c87b0e72a24ec119d0bb778837666c",
+      "git_blob": "5bc17be6983165111b87aacfa83cff8e51e0d2da"
+    },
+    {
+      "path": "app_admin/src/app/models/user.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/models/user.ts",
+      "bytes": 59,
+      "sha256": "2534c2bd09eae436b015c0ddfa12b6b84b3fddf53f66224758ca51529b0e5d3b",
+      "git_blob": "83825e04f26bf8b77e61dcb253466a1b53d860ca"
+    },
+    {
+      "path": "app_admin/src/app/navbar/navbar.component.css",
+      "preserved_path": "archive/coursework/app_admin/src/app/navbar/navbar.component.css",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "app_admin/src/app/navbar/navbar.component.html",
+      "preserved_path": "archive/coursework/app_admin/src/app/navbar/navbar.component.html",
+      "bytes": 919,
+      "sha256": "5efee4165d9006de31438955f1f2877dc3a00a879ca1b2f9dc189ca8998468a5",
+      "git_blob": "bd4f0b8f969d94f10c400a994ec459d12396fb2c"
+    },
+    {
+      "path": "app_admin/src/app/navbar/navbar.component.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/navbar/navbar.component.ts",
+      "bytes": 681,
+      "sha256": "84a0537f15e60d6b323a3e453060bfdf623df83620b31f1534e8331e9219bcbf",
+      "git_blob": "eadc8faddb824aea5a58cee6f091ddbbd4743b05"
+    },
+    {
+      "path": "app_admin/src/app/services/authentication.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/services/authentication.ts",
+      "bytes": 1662,
+      "sha256": "8b60652bad48c49bc12ce4385d18c1f67908a2d1c4d04348d66c2295325d2110",
+      "git_blob": "9cfdf7b22db151fd3784b00bfc95c504e05e7904"
+    },
+    {
+      "path": "app_admin/src/app/services/trip-data.service.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/services/trip-data.service.ts",
+      "bytes": 2292,
+      "sha256": "9a3433f6c9d5ccb9d88fa970f74749fca2184c2a9e30a42e6597dfb970647eb5",
+      "git_blob": "282346e3a0ba8598fbe6291ea0dcbcccbbd53ad3"
+    },
+    {
+      "path": "app_admin/src/app/storage.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/storage.ts",
+      "bytes": 190,
+      "sha256": "984b33bbdb7886c72341d6fb4c8d4096de7335297d852f9150decf6709766fab",
+      "git_blob": "c2e734babb922007d0f429ada75a0125fc02640e"
+    },
+    {
+      "path": "app_admin/src/app/trip-card/trip-card.component.css",
+      "preserved_path": "archive/coursework/app_admin/src/app/trip-card/trip-card.component.css",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "app_admin/src/app/trip-card/trip-card.component.html",
+      "preserved_path": "archive/coursework/app_admin/src/app/trip-card/trip-card.component.html",
+      "bytes": 601,
+      "sha256": "5cd685c6f0a9e57bb9a79f9f1a390280329af2c992948acd43f738e7515875e6",
+      "git_blob": "edd266bdf188a77d3a547debbcda8c5f2e53c833"
+    },
+    {
+      "path": "app_admin/src/app/trip-card/trip-card.component.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/trip-card/trip-card.component.ts",
+      "bytes": 860,
+      "sha256": "cce46fa53191b90000731c3f22855059840188ed416ba83fe2aee1d492e1296d",
+      "git_blob": "f02337a2c4dd149f49bdb79d1dd1b07be0dcb1bf"
+    },
+    {
+      "path": "app_admin/src/app/trip-listing/trip-listing.component.css",
+      "preserved_path": "archive/coursework/app_admin/src/app/trip-listing/trip-listing.component.css",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "app_admin/src/app/trip-listing/trip-listing.component.html",
+      "preserved_path": "archive/coursework/app_admin/src/app/trip-listing/trip-listing.component.html",
+      "bytes": 289,
+      "sha256": "4cef1cf486f44d71b2f67c1024175b6dcb9347c48ae752b2fb99bd8e7f9b8432",
+      "git_blob": "f6165a971e3a56143f585c906e5a9199f9ab8ce6"
+    },
+    {
+      "path": "app_admin/src/app/trip-listing/trip-listing.component.ts",
+      "preserved_path": "archive/coursework/app_admin/src/app/trip-listing/trip-listing.component.ts",
+      "bytes": 1331,
+      "sha256": "6ce8d553091435a0dcd40a19299a1d62e87f7fbd84c994bd13ba8a49571c567b",
+      "git_blob": "ef03c0cf81dd6c87f5e50a7ec3c22dfcc64e3f7a"
+    },
+    {
+      "path": "app_admin/src/assets/.gitkeep",
+      "preserved_path": "archive/coursework/app_admin/src/assets/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "app_admin/src/assets/css/styles.css",
+      "preserved_path": "archive/coursework/app_admin/src/assets/css/styles.css",
+      "bytes": 80,
+      "sha256": "c7295b915b6a250b910d30ff3b9d1991b6f43c9474d3afafc6cba59eee44383e",
+      "git_blob": "90d4ee0072ce3fc41812f8af910219f9eea3c3de"
+    },
+    {
+      "path": "app_admin/src/assets/images/bg-adbox.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/bg-adbox.png",
+      "bytes": 3171,
+      "sha256": "70e06d18e1dcf1d7b55898346d44b8334844c5f28484152e8bbffd34df07a44b",
+      "git_blob": "d557c37176e42b90c990f3b7d709bb72345e7331"
+    },
+    {
+      "path": "app_admin/src/assets/images/bg-body.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/bg-body.jpg",
+      "bytes": 1951,
+      "sha256": "e6ae72671b539ac0944e9b128bd2a5ca50c36b8f19022a58469bdd003e3569b2",
+      "git_blob": "87804c03428c6802af0d01298a5616a3fa5f7e12"
+    },
+    {
+      "path": "app_admin/src/assets/images/bg-box.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/bg-box.png",
+      "bytes": 1485,
+      "sha256": "fdd47ce5019c2bf5598a2ff997d868ec83c6bf0ce4f464789f8245ebdf543c7c",
+      "git_blob": "81c4d2778737f4075e49c14f8c6a8f58cb7e7d12"
+    },
+    {
+      "path": "app_admin/src/assets/images/bg-foodDetail.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/bg-foodDetail.png",
+      "bytes": 993,
+      "sha256": "954a0e827bc93dc06091125d2281b57b6df423b178e0319d1fa70ae7021b809a",
+      "git_blob": "0733f92ef6c3047d8920196dacff987b609194b5"
+    },
+    {
+      "path": "app_admin/src/assets/images/bg-foodInfos.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/bg-foodInfos.png",
+      "bytes": 932,
+      "sha256": "3bcaf9599eb0bb3d65822dcbe907d9287d785d8defbfcecacddcf8245c2f0034",
+      "git_blob": "703a17eb6557bf2bef1fc3c9ddb9aa8f09f2eac7"
+    },
+    {
+      "path": "app_admin/src/assets/images/bg-menu.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/bg-menu.png",
+      "bytes": 1129,
+      "sha256": "f9be781a44c762c3cfeccb985b1c3518594a7de89766c5c54b62b92e44d990b4",
+      "git_blob": "edaf5fdcf52ce17be294783ca4032f88404f718c"
+    },
+    {
+      "path": "app_admin/src/assets/images/bg-navigation.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/bg-navigation.png",
+      "bytes": 1479,
+      "sha256": "73f7e943dc8696b4b3d84fa53e50024b9034c90a3dbd79e0f2c0757356f0fee1",
+      "git_blob": "a17a30d4ef1ec6f8617d082685021be2c22b83bc"
+    },
+    {
+      "path": "app_admin/src/assets/images/bg-pattern.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/bg-pattern.jpg",
+      "bytes": 57554,
+      "sha256": "91037181c95db2e55512f2b2c2b2687629ca80a5b4544ce0d1a438d2c817d167",
+      "git_blob": "ea134260e47f7225d04338a59a31ef965e8fb481"
+    },
+    {
+      "path": "app_admin/src/assets/images/btn-send.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/btn-send.png",
+      "bytes": 2369,
+      "sha256": "0d0b9b18b9d5653768b3a1c5754ad6cf2064e13177d0d25f91a29a59e858a193",
+      "git_blob": "4086b608bee49e0e5697150aeef2b7cf86deb19c"
+    },
+    {
+      "path": "app_admin/src/assets/images/buffet.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/buffet.jpg",
+      "bytes": 48534,
+      "sha256": "30b1c1f1e2cb0140963883de13be86084be27588ac7d884933106810ea287c76",
+      "git_blob": "915f84ab3ea9f40a87273ab11677fbb7aab235c5"
+    },
+    {
+      "path": "app_admin/src/assets/images/content-box.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/content-box.png",
+      "bytes": 1548,
+      "sha256": "3260177bd50ab6f5c50fa8d9f9aa99c5ee3bc7f040279c443ef4ca31eb99e7be",
+      "git_blob": "c973b0fb1f0ec01771ee7777fd914038d6da6329"
+    },
+    {
+      "path": "app_admin/src/assets/images/deluxe.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/deluxe.jpg",
+      "bytes": 51303,
+      "sha256": "556cd525f4c91698aef5dc401a3594597634716e91e5ae3983a9f3961265996a",
+      "git_blob": "90fa37b1b66abd31b66248a3886fe18ff43e85b8"
+    },
+    {
+      "path": "app_admin/src/assets/images/desserts.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/desserts.jpg",
+      "bytes": 42893,
+      "sha256": "866178a65e1b6d21c63d021b62e365abb2631d511cfa9a39115d3a50cea1936e",
+      "git_blob": "6b9f560ba1c52d322c8fa4d8b50e9e180f397776"
+    },
+    {
+      "path": "app_admin/src/assets/images/dive-site.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/dive-site.png",
+      "bytes": 58387,
+      "sha256": "efe33f7d442da074e38358f7b2a2d89487bb10326e4c66813d31410a1d1cf41f",
+      "git_blob": "b43b23643f58d8868868d9f5517f1d16503d1668"
+    },
+    {
+      "path": "app_admin/src/assets/images/first-class.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/first-class.jpg",
+      "bytes": 34421,
+      "sha256": "fab69f2b86ae7ae9c503d7f8fc17bb14592c21609f29f37697c2984544922412",
+      "git_blob": "45a1aa3b710ab29b005c9f6c1e6eaa4e8d931bbe"
+    },
+    {
+      "path": "app_admin/src/assets/images/food.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/food.png",
+      "bytes": 58849,
+      "sha256": "c5427b77ae47f745d00cad48767874c7359964e16cf21a58e95ce9cdbce76e57",
+      "git_blob": "98783ba54b89ddf2357dfb89e8172b76111a6a25"
+    },
+    {
+      "path": "app_admin/src/assets/images/icons.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/icons.png",
+      "bytes": 6190,
+      "sha256": "d03094c39b315ca608936bc9cc61da57b4da2c4767ef03e50f9c8260ccc8e6f4",
+      "git_blob": "6a97393b7c0dcf9c9923fe5aa6c989eeda9ad221"
+    },
+    {
+      "path": "app_admin/src/assets/images/kayak.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/kayak.jpg",
+      "bytes": 53502,
+      "sha256": "4ba4f31f47de54c17df7c5e7199e4cec65577395065e7ee216b99ecc76924962",
+      "git_blob": "3e244b81128f7451864ca6413e7c5973861b7cf5"
+    },
+    {
+      "path": "app_admin/src/assets/images/logo.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/logo.png",
+      "bytes": 10526,
+      "sha256": "93f77efb95e53731c9fc983e24df75b8a865e3e66ceca9881cb72e7f9f935a86",
+      "git_blob": "64e0a166ca5de5527f83499f40bfa5f32b1a7626"
+    },
+    {
+      "path": "app_admin/src/assets/images/reef1.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/reef1.jpg",
+      "bytes": 46505,
+      "sha256": "113a4ef1d8bd9cfdc4262a3b4946b7628169f4f76b4d34b75d989f936bf2fbcb",
+      "git_blob": "9bf6757f36ca88b771b7d59b365bb4c0b622ba2a"
+    },
+    {
+      "path": "app_admin/src/assets/images/reef2.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/reef2.jpg",
+      "bytes": 45070,
+      "sha256": "3186b77407f17f2d78ac4d1326408ad1eb11bc8a994f8b36e07703c7bb6784b3",
+      "git_blob": "e59986795e329e1ce3d5dfcab9650a04a32761c0"
+    },
+    {
+      "path": "app_admin/src/assets/images/reef3.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/reef3.jpg",
+      "bytes": 45273,
+      "sha256": "601c84840f31437c8763f9d5e459b870d1352c94de62808273262a647bb2ee5d",
+      "git_blob": "27852a7c952017c657535a2a5d1925aaec3b61fb"
+    },
+    {
+      "path": "app_admin/src/assets/images/rooms.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/rooms.png",
+      "bytes": 48262,
+      "sha256": "468e5af9baee5cc4014fed844393c91f7cb04587ff1b19014926291875ac857f",
+      "git_blob": "d5d58b03338ce1cb75888e263076eaa6d32fad24"
+    },
+    {
+      "path": "app_admin/src/assets/images/sea-sound.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/sea-sound.jpg",
+      "bytes": 55656,
+      "sha256": "f1fd5fec6d5b81a2d2bc2929e370d8c2a4efe243157922843a9a94cf0c8ad225",
+      "git_blob": "2ebf0332c09e9b1d78a45a567be630209cf4f91d"
+    },
+    {
+      "path": "app_admin/src/assets/images/seafoods.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/seafoods.jpg",
+      "bytes": 48301,
+      "sha256": "b2c83f936bf9162b0a73d4c8122be69addedb2c797df17f8de968220bc053253",
+      "git_blob": "6ff506a9275feddb5a6e0eac58998833b4d4ae26"
+    },
+    {
+      "path": "app_admin/src/assets/images/searchbar.png",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/searchbar.png",
+      "bytes": 2045,
+      "sha256": "a34897767e846471bd9f475677b30f35e93da32882020695bdbc45f5fbcd34a6",
+      "git_blob": "aaa8a15a24a120bf70de7d68ce59f3415ce1382c"
+    },
+    {
+      "path": "app_admin/src/assets/images/suite.jpg",
+      "preserved_path": "archive/coursework/app_admin/src/assets/images/suite.jpg",
+      "bytes": 32018,
+      "sha256": "98b29c70a3bce001648313e8c3623b05c327181f8b2f0359172512d0f1429586",
+      "git_blob": "67ac1e70d3b87a3d07f231976728a0d1a06ab64e"
+    },
+    {
+      "path": "app_admin/src/browserslist",
+      "preserved_path": "archive/coursework/app_admin/src/browserslist",
+      "bytes": 388,
+      "sha256": "67d12742e9841a68cb9028171fc93806f1c7c752e7f4e43be69ce691e7a10a80",
+      "git_blob": "37371cb04b9f1986d952499cdf9613c9d5d8ca8c"
+    },
+    {
+      "path": "app_admin/src/environments/environment.prod.ts",
+      "preserved_path": "archive/coursework/app_admin/src/environments/environment.prod.ts",
+      "bytes": 51,
+      "sha256": "365e9914fc285641a8c9152fa331c83164325564451bd2b05c73859ceaf54a3c",
+      "git_blob": "3612073bc31cd4c1f5d6cbb00318521e9a61bd8a"
+    },
+    {
+      "path": "app_admin/src/environments/environment.ts",
+      "preserved_path": "archive/coursework/app_admin/src/environments/environment.ts",
+      "bytes": 662,
+      "sha256": "f5aa4e3c0ed4c5f5445d1dcad5f62ed3294cb1d2aedfb2d74c69273ee6acdd56",
+      "git_blob": "7b4f817adb754769ca126a939d48ac4b0850489d"
+    },
+    {
+      "path": "app_admin/src/favicon.ico",
+      "preserved_path": "archive/coursework/app_admin/src/favicon.ico",
+      "bytes": 5430,
+      "sha256": "b9ccbb7100e13ae95ac18a3a9ed00857f321b63b498f1fb7abab506fc1c40e99",
+      "git_blob": "8081c7ceaf2be08bf59010158c586170d9d2d517"
+    },
+    {
+      "path": "app_admin/src/index.html",
+      "preserved_path": "archive/coursework/app_admin/src/index.html",
+      "bytes": 1104,
+      "sha256": "cbd287b622ed05904353509163a41acc40b8b43f4eb0848cec6b65d02c365d66",
+      "git_blob": "75ed3a7b6a217e2d35627ee19df7113806c6f16b"
+    },
+    {
+      "path": "app_admin/src/karma.conf.js",
+      "preserved_path": "archive/coursework/app_admin/src/karma.conf.js",
+      "bytes": 964,
+      "sha256": "db0f0f97c703e26be027ea81e2f977702a8089969293e225912a5128278f1b78",
+      "git_blob": "b6e00421c95f925352ccf765b942a8e94c0cdc74"
+    },
+    {
+      "path": "app_admin/src/main.ts",
+      "preserved_path": "archive/coursework/app_admin/src/main.ts",
+      "bytes": 373,
+      "sha256": "c59439a6ea069ea7a0b44ed4e3fe14d44d083643ffee80ba6c489f82c0e610a8",
+      "git_blob": "28bfa9e1feefb88006223a0657cd69723f0b9d78"
+    },
+    {
+      "path": "app_admin/src/polyfills.ts",
+      "preserved_path": "archive/coursework/app_admin/src/polyfills.ts",
+      "bytes": 3194,
+      "sha256": "c13b8e78c4888ac21bfb65e825cf26f8f046c710f5acfe3b062f16bd2f305787",
+      "git_blob": "d310405a6817a4b84bb6117fb709e2c6ea11ef55"
+    },
+    {
+      "path": "app_admin/src/test.ts",
+      "preserved_path": "archive/coursework/app_admin/src/test.ts",
+      "bytes": 642,
+      "sha256": "d0e763cd3db1c76fa804d238422f1120ed648d21ed4a172c2d3476e5060a14c4",
+      "git_blob": "16317897b1c50a3a71bc775a8d6429f2b4c6cf98"
+    },
+    {
+      "path": "app_admin/src/tsconfig.app.json",
+      "preserved_path": "archive/coursework/app_admin/src/tsconfig.app.json",
+      "bytes": 166,
+      "sha256": "6ca7a0d4cc20b58e68e34a9170c7244438ce30732a789735f4e3858c447af9b2",
+      "git_blob": "190fd300b601e168a3d185dbfa2758ab73257479"
+    },
+    {
+      "path": "app_admin/src/tsconfig.spec.json",
+      "preserved_path": "archive/coursework/app_admin/src/tsconfig.spec.json",
+      "bytes": 256,
+      "sha256": "1f72af709cdccb1f22455e4ba73caab1ccff0592e8629a4962bcdc5451f1921a",
+      "git_blob": "de7733630eb224b246854a20934f792051926e8f"
+    },
+    {
+      "path": "app_admin/src/tslint.json",
+      "preserved_path": "archive/coursework/app_admin/src/tslint.json",
+      "bytes": 314,
+      "sha256": "0963b8e3ac89e333c2646ca20e2adde926082855789479076c39184214ce4afc",
+      "git_blob": "52e2c1a5a74ce268bec92d34cd3bca751624adb3"
+    },
+    {
+      "path": "app_admin/tsconfig.json",
+      "preserved_path": "archive/coursework/app_admin/tsconfig.json",
+      "bytes": 408,
+      "sha256": "4f84e793613e49438cbbfbfb3fda25591cf8d20309917e424a9810891e8199a1",
+      "git_blob": "916247e4cb29ef8666bebd0f7e9a4abed8bbf928"
+    },
+    {
+      "path": "app_admin/tslint.json",
+      "preserved_path": "archive/coursework/app_admin/tslint.json",
+      "bytes": 2837,
+      "sha256": "90d3bd1ccc3dcb6a13a01cd172d39ac9c4fe01022b95807579a41f0f98b684d4",
+      "git_blob": "6ddb6b2931511b11e5d5938f76076fb37e70363e"
+    },
+    {
+      "path": "app_api/config/passport.js",
+      "preserved_path": "archive/coursework/app_api/config/passport.js",
+      "bytes": 770,
+      "sha256": "8d4124960e46088184b3884dde8c786d5cea404c9fcceae454f27825b77e652a",
+      "git_blob": "135ddcb997536a36ae5d96b25779388fd3d4f8f5"
+    },
+    {
+      "path": "app_api/controllers/authentication.js",
+      "preserved_path": "archive/coursework/app_api/controllers/authentication.js",
+      "bytes": 1407,
+      "sha256": "d3dadb4cbf929f3a2db0a23744016c8a2ea9f8fbc70ed97fbfa181adacc2e9c1",
+      "git_blob": "6a3769a8d257658598fd132066a74ec14721a332"
+    },
+    {
+      "path": "app_api/controllers/trips.js",
+      "preserved_path": "archive/coursework/app_api/controllers/trips.js",
+      "bytes": 4208,
+      "sha256": "b7b17dc9e9008cad28195b53664ad25eb1de0d902bcb997f0a983c29a331e4cd",
+      "git_blob": "fda3c45e70a1e44db34b73c903c57fec811e9c46"
+    },
+    {
+      "path": "app_api/database/db.js",
+      "preserved_path": "archive/coursework/app_api/database/db.js",
+      "bytes": 1518,
+      "sha256": "e9506c6a1cf97ebee66caa3394121af294c3b1e21a7266f6fc532dde8fe87eef",
+      "git_blob": "d314367150b645f80c72a60bd078f1aebfe2445a"
+    },
+    {
+      "path": "app_api/database/models/travlr.js",
+      "preserved_path": "archive/coursework/app_api/database/models/travlr.js",
+      "bytes": 532,
+      "sha256": "74d9fc180d272d55ea7109b968db738477fa4ee1a6f73e216ab533944ef5f9c4",
+      "git_blob": "4ff95245bf9e30a8e0267b22e5b1f89d2346497a"
+    },
+    {
+      "path": "app_api/database/models/user.js",
+      "preserved_path": "archive/coursework/app_api/database/models/user.js",
+      "bytes": 1145,
+      "sha256": "f5fa9a0acec15d3baf6ea842b13adbdbc7df3492969978f7b0f029d32fa16112",
+      "git_blob": "0c24cac75644e6c1ca3185540c0a2dc5921b8143"
+    },
+    {
+      "path": "app_api/routes/index.js",
+      "preserved_path": "archive/coursework/app_api/routes/index.js",
+      "bytes": 741,
+      "sha256": "55957fa2f7fb5c486e2b028b538e56cdcd9305bed3e1d17bb21dce12d4806f8b",
+      "git_blob": "04b66ffa8bd6f6000ce1f4565f566875a1411557"
+    },
+    {
+      "path": "app_server/controllers/main.js",
+      "preserved_path": "archive/coursework/app_server/controllers/main.js",
+      "bytes": 117,
+      "sha256": "19ea43165862f2f503a0bc1192c40faab1436c2227f1ef4f7319e59cb7af9261",
+      "git_blob": "bda9a5e7c58d70e23f3f734a3b13f39f2b0a3fea"
+    },
+    {
+      "path": "app_server/controllers/travel.js",
+      "preserved_path": "archive/coursework/app_server/controllers/travel.js",
+      "bytes": 1205,
+      "sha256": "5a03fc65802ca8a7f9b43e9c8a1d20bdcb3c09f018ec7ea44a8227e6b2dd4517",
+      "git_blob": "4ce6d9a63bb9e13c75801292b330720f5b14d99d"
+    },
+    {
+      "path": "app_server/routes/index.js",
+      "preserved_path": "archive/coursework/app_server/routes/index.js",
+      "bytes": 199,
+      "sha256": "de1941b1ae9454a4df16ab24284baf0ff6e27a378faa1f52b98a2e6db42f390d",
+      "git_blob": "1d09692dd85b7083ff7ce0ed69100982bfc61ff9"
+    },
+    {
+      "path": "app_server/routes/travel.js",
+      "preserved_path": "archive/coursework/app_server/routes/travel.js",
+      "bytes": 209,
+      "sha256": "79d69d67008eae4dfe13d88c54c1a76fa84abbb6dcde2fa04fb694d2bc74554f",
+      "git_blob": "9926f3525d582626dbd6bfcae5edde4cddaa7bf7"
+    },
+    {
+      "path": "app_server/routes/users.js",
+      "preserved_path": "archive/coursework/app_server/routes/users.js",
+      "bytes": 203,
+      "sha256": "b490d897c4ba01cd926744448b86d9e97a35d0f9c545d633dd0791cdd84a38b5",
+      "git_blob": "623e4302bee32ccc080d1c83ee2e55a426c9bac8"
+    },
+    {
+      "path": "app_server/views/error.hbs",
+      "preserved_path": "archive/coursework/app_server/views/error.hbs",
+      "bytes": 74,
+      "sha256": "34b95aa76bde1736d70cf3da177b141d928e473df4bd0fef1cfbcc4cd00fadf3",
+      "git_blob": "06597656253f827fc78314c829a767d0f8d529a3"
+    },
+    {
+      "path": "app_server/views/index.hbs",
+      "preserved_path": "archive/coursework/app_server/views/index.hbs",
+      "bytes": 47,
+      "sha256": "a1156ce430d25014def15b191386f1af4d710084143d15ff39d57e82abe4b032",
+      "git_blob": "1f308fdb35bd2a1329caa4b845014109a9750ac2"
+    },
+    {
+      "path": "app_server/views/layout.hbs",
+      "preserved_path": "archive/coursework/app_server/views/layout.hbs",
+      "bytes": 173,
+      "sha256": "1d8fae43b2a39c07814a491b37b9bd0da0e5c4ab4bec762a4a948ba5bddd305d",
+      "git_blob": "068eb6bee2620aea0c61dc4a9b2c572c60c6ff09"
+    },
+    {
+      "path": "app_server/views/partials/footer.hbs",
+      "preserved_path": "archive/coursework/app_server/views/partials/footer.hbs",
+      "bytes": 1178,
+      "sha256": "2da978a6e7685b5d80a48ee9d3ce4d23ab8da4af078abc7976c5cd86781a0807",
+      "git_blob": "53e390cb7e8f16fe0025020ad0b541f1366e8570"
+    },
+    {
+      "path": "app_server/views/partials/header.hbs",
+      "preserved_path": "archive/coursework/app_server/views/partials/header.hbs",
+      "bytes": 827,
+      "sha256": "8a65b3667ca2b5d53d212443d20c2aa1cb21d0bac08baab72c6a79c9f0c52ec0",
+      "git_blob": "e451ccad1aab28f780251c4251aa520df44499cb"
+    },
+    {
+      "path": "app_server/views/travel.hbs",
+      "preserved_path": "archive/coursework/app_server/views/travel.hbs",
+      "bytes": 749,
+      "sha256": "75a85d0ee6ed638480bfd571457e50c20136cd3f8a5f740f5ac86ddf191903a0",
+      "git_blob": "93436713d92ed5b4c8013f99796ca8e64898b09c"
+    },
+    {
+      "path": "bin/www",
+      "preserved_path": "archive/coursework/bin/www",
+      "bytes": 1592,
+      "sha256": "8bfc98a4cfce53a469b0042c6f36d24ab2b8ff8a69ef3e0d78ae111b306bf8cb",
+      "git_blob": "4bd4b4039776194a1dc52c24679bff2783623b0a"
+    },
+    {
+      "path": "data/trips.json",
+      "preserved_path": "archive/coursework/data/trips.json",
+      "bytes": 2059,
+      "sha256": "04f9a23c11f50f1f94a04c26622dddc899cdde1701f156890e29057ce88b1f20",
+      "git_blob": "101e7bebec8ecaac96f8892d050868a703e65aca"
+    },
+    {
+      "path": "package-lock.json",
+      "preserved_path": "archive/coursework/package-lock.json",
+      "bytes": 77199,
+      "sha256": "393a4cada2e9362326a212e7db7f9ed71d01474b6883f4f21420dbcd8a22f390",
+      "git_blob": "0ddbe11d40ccac90043a5c360fb97a349da14de2"
+    },
+    {
+      "path": "package.json",
+      "preserved_path": "archive/coursework/package.json",
+      "bytes": 727,
+      "sha256": "c31df52b1430e6f787b43636965e7cdb44393e463b58c010f6540355498a2ba4",
+      "git_blob": "cc460c4a4deb9ad176c45ce6d7220e0ad16bafc4"
+    },
+    {
+      "path": "public/about.html",
+      "preserved_path": "archive/coursework/public/about.html",
+      "bytes": 4309,
+      "sha256": "798bffecfa90b3a187a763e2602c43d6c61f46dfa9a815d82c0e9d6131bce6c1",
+      "git_blob": "cc1b79ff086841427171935ca30557b874564340"
+    },
+    {
+      "path": "public/contact.html",
+      "preserved_path": "archive/coursework/public/contact.html",
+      "bytes": 3096,
+      "sha256": "1a16c85ecb344be03a17c79ab2cc9664be9d3c3ddc5c870124f54330dfc51286",
+      "git_blob": "2893e257e0b4fea9d7b971035944c74fa1fd38a2"
+    },
+    {
+      "path": "public/css/style.css",
+      "preserved_path": "archive/coursework/public/css/style.css",
+      "bytes": 10192,
+      "sha256": "3797fc379152056aaac50c216263064aab224bd4c039cb6f25f609643edcf990",
+      "git_blob": "737676f774127a4afdaf8d7283ee5e2d173741ff"
+    },
+    {
+      "path": "public/images/bg-adbox.png",
+      "preserved_path": "archive/coursework/public/images/bg-adbox.png",
+      "bytes": 3171,
+      "sha256": "70e06d18e1dcf1d7b55898346d44b8334844c5f28484152e8bbffd34df07a44b",
+      "git_blob": "d557c37176e42b90c990f3b7d709bb72345e7331"
+    },
+    {
+      "path": "public/images/bg-body.jpg",
+      "preserved_path": "archive/coursework/public/images/bg-body.jpg",
+      "bytes": 1951,
+      "sha256": "e6ae72671b539ac0944e9b128bd2a5ca50c36b8f19022a58469bdd003e3569b2",
+      "git_blob": "87804c03428c6802af0d01298a5616a3fa5f7e12"
+    },
+    {
+      "path": "public/images/bg-box.png",
+      "preserved_path": "archive/coursework/public/images/bg-box.png",
+      "bytes": 1485,
+      "sha256": "fdd47ce5019c2bf5598a2ff997d868ec83c6bf0ce4f464789f8245ebdf543c7c",
+      "git_blob": "81c4d2778737f4075e49c14f8c6a8f58cb7e7d12"
+    },
+    {
+      "path": "public/images/bg-foodDetail.png",
+      "preserved_path": "archive/coursework/public/images/bg-foodDetail.png",
+      "bytes": 993,
+      "sha256": "954a0e827bc93dc06091125d2281b57b6df423b178e0319d1fa70ae7021b809a",
+      "git_blob": "0733f92ef6c3047d8920196dacff987b609194b5"
+    },
+    {
+      "path": "public/images/bg-foodInfos.png",
+      "preserved_path": "archive/coursework/public/images/bg-foodInfos.png",
+      "bytes": 932,
+      "sha256": "3bcaf9599eb0bb3d65822dcbe907d9287d785d8defbfcecacddcf8245c2f0034",
+      "git_blob": "703a17eb6557bf2bef1fc3c9ddb9aa8f09f2eac7"
+    },
+    {
+      "path": "public/images/bg-menu.png",
+      "preserved_path": "archive/coursework/public/images/bg-menu.png",
+      "bytes": 1129,
+      "sha256": "f9be781a44c762c3cfeccb985b1c3518594a7de89766c5c54b62b92e44d990b4",
+      "git_blob": "edaf5fdcf52ce17be294783ca4032f88404f718c"
+    },
+    {
+      "path": "public/images/bg-navigation.png",
+      "preserved_path": "archive/coursework/public/images/bg-navigation.png",
+      "bytes": 1479,
+      "sha256": "73f7e943dc8696b4b3d84fa53e50024b9034c90a3dbd79e0f2c0757356f0fee1",
+      "git_blob": "a17a30d4ef1ec6f8617d082685021be2c22b83bc"
+    },
+    {
+      "path": "public/images/bg-pattern.jpg",
+      "preserved_path": "archive/coursework/public/images/bg-pattern.jpg",
+      "bytes": 57554,
+      "sha256": "91037181c95db2e55512f2b2c2b2687629ca80a5b4544ce0d1a438d2c817d167",
+      "git_blob": "ea134260e47f7225d04338a59a31ef965e8fb481"
+    },
+    {
+      "path": "public/images/btn-send.png",
+      "preserved_path": "archive/coursework/public/images/btn-send.png",
+      "bytes": 2369,
+      "sha256": "0d0b9b18b9d5653768b3a1c5754ad6cf2064e13177d0d25f91a29a59e858a193",
+      "git_blob": "4086b608bee49e0e5697150aeef2b7cf86deb19c"
+    },
+    {
+      "path": "public/images/buffet.jpg",
+      "preserved_path": "archive/coursework/public/images/buffet.jpg",
+      "bytes": 48534,
+      "sha256": "30b1c1f1e2cb0140963883de13be86084be27588ac7d884933106810ea287c76",
+      "git_blob": "915f84ab3ea9f40a87273ab11677fbb7aab235c5"
+    },
+    {
+      "path": "public/images/content-box.png",
+      "preserved_path": "archive/coursework/public/images/content-box.png",
+      "bytes": 1548,
+      "sha256": "3260177bd50ab6f5c50fa8d9f9aa99c5ee3bc7f040279c443ef4ca31eb99e7be",
+      "git_blob": "c973b0fb1f0ec01771ee7777fd914038d6da6329"
+    },
+    {
+      "path": "public/images/deluxe.jpg",
+      "preserved_path": "archive/coursework/public/images/deluxe.jpg",
+      "bytes": 51303,
+      "sha256": "556cd525f4c91698aef5dc401a3594597634716e91e5ae3983a9f3961265996a",
+      "git_blob": "90fa37b1b66abd31b66248a3886fe18ff43e85b8"
+    },
+    {
+      "path": "public/images/desserts.jpg",
+      "preserved_path": "archive/coursework/public/images/desserts.jpg",
+      "bytes": 42893,
+      "sha256": "866178a65e1b6d21c63d021b62e365abb2631d511cfa9a39115d3a50cea1936e",
+      "git_blob": "6b9f560ba1c52d322c8fa4d8b50e9e180f397776"
+    },
+    {
+      "path": "public/images/dive-site.png",
+      "preserved_path": "archive/coursework/public/images/dive-site.png",
+      "bytes": 58387,
+      "sha256": "efe33f7d442da074e38358f7b2a2d89487bb10326e4c66813d31410a1d1cf41f",
+      "git_blob": "b43b23643f58d8868868d9f5517f1d16503d1668"
+    },
+    {
+      "path": "public/images/first-class.jpg",
+      "preserved_path": "archive/coursework/public/images/first-class.jpg",
+      "bytes": 34421,
+      "sha256": "fab69f2b86ae7ae9c503d7f8fc17bb14592c21609f29f37697c2984544922412",
+      "git_blob": "45a1aa3b710ab29b005c9f6c1e6eaa4e8d931bbe"
+    },
+    {
+      "path": "public/images/food.png",
+      "preserved_path": "archive/coursework/public/images/food.png",
+      "bytes": 58849,
+      "sha256": "c5427b77ae47f745d00cad48767874c7359964e16cf21a58e95ce9cdbce76e57",
+      "git_blob": "98783ba54b89ddf2357dfb89e8172b76111a6a25"
+    },
+    {
+      "path": "public/images/icons.png",
+      "preserved_path": "archive/coursework/public/images/icons.png",
+      "bytes": 6190,
+      "sha256": "d03094c39b315ca608936bc9cc61da57b4da2c4767ef03e50f9c8260ccc8e6f4",
+      "git_blob": "6a97393b7c0dcf9c9923fe5aa6c989eeda9ad221"
+    },
+    {
+      "path": "public/images/kayak.jpg",
+      "preserved_path": "archive/coursework/public/images/kayak.jpg",
+      "bytes": 53502,
+      "sha256": "4ba4f31f47de54c17df7c5e7199e4cec65577395065e7ee216b99ecc76924962",
+      "git_blob": "3e244b81128f7451864ca6413e7c5973861b7cf5"
+    },
+    {
+      "path": "public/images/logo.png",
+      "preserved_path": "archive/coursework/public/images/logo.png",
+      "bytes": 10526,
+      "sha256": "93f77efb95e53731c9fc983e24df75b8a865e3e66ceca9881cb72e7f9f935a86",
+      "git_blob": "64e0a166ca5de5527f83499f40bfa5f32b1a7626"
+    },
+    {
+      "path": "public/images/reef1.jpg",
+      "preserved_path": "archive/coursework/public/images/reef1.jpg",
+      "bytes": 46505,
+      "sha256": "113a4ef1d8bd9cfdc4262a3b4946b7628169f4f76b4d34b75d989f936bf2fbcb",
+      "git_blob": "9bf6757f36ca88b771b7d59b365bb4c0b622ba2a"
+    },
+    {
+      "path": "public/images/reef2.jpg",
+      "preserved_path": "archive/coursework/public/images/reef2.jpg",
+      "bytes": 45070,
+      "sha256": "3186b77407f17f2d78ac4d1326408ad1eb11bc8a994f8b36e07703c7bb6784b3",
+      "git_blob": "e59986795e329e1ce3d5dfcab9650a04a32761c0"
+    },
+    {
+      "path": "public/images/reef3.jpg",
+      "preserved_path": "archive/coursework/public/images/reef3.jpg",
+      "bytes": 45273,
+      "sha256": "601c84840f31437c8763f9d5e459b870d1352c94de62808273262a647bb2ee5d",
+      "git_blob": "27852a7c952017c657535a2a5d1925aaec3b61fb"
+    },
+    {
+      "path": "public/images/rooms.png",
+      "preserved_path": "archive/coursework/public/images/rooms.png",
+      "bytes": 48262,
+      "sha256": "468e5af9baee5cc4014fed844393c91f7cb04587ff1b19014926291875ac857f",
+      "git_blob": "d5d58b03338ce1cb75888e263076eaa6d32fad24"
+    },
+    {
+      "path": "public/images/sea-sound.jpg",
+      "preserved_path": "archive/coursework/public/images/sea-sound.jpg",
+      "bytes": 55656,
+      "sha256": "f1fd5fec6d5b81a2d2bc2929e370d8c2a4efe243157922843a9a94cf0c8ad225",
+      "git_blob": "2ebf0332c09e9b1d78a45a567be630209cf4f91d"
+    },
+    {
+      "path": "public/images/seafoods.jpg",
+      "preserved_path": "archive/coursework/public/images/seafoods.jpg",
+      "bytes": 48301,
+      "sha256": "b2c83f936bf9162b0a73d4c8122be69addedb2c797df17f8de968220bc053253",
+      "git_blob": "6ff506a9275feddb5a6e0eac58998833b4d4ae26"
+    },
+    {
+      "path": "public/images/searchbar.png",
+      "preserved_path": "archive/coursework/public/images/searchbar.png",
+      "bytes": 2045,
+      "sha256": "a34897767e846471bd9f475677b30f35e93da32882020695bdbc45f5fbcd34a6",
+      "git_blob": "aaa8a15a24a120bf70de7d68ce59f3415ce1382c"
+    },
+    {
+      "path": "public/images/suite.jpg",
+      "preserved_path": "archive/coursework/public/images/suite.jpg",
+      "bytes": 32018,
+      "sha256": "98b29c70a3bce001648313e8c3623b05c327181f8b2f0359172512d0f1429586",
+      "git_blob": "67ac1e70d3b87a3d07f231976728a0d1a06ab64e"
+    },
+    {
+      "path": "public/index.html",
+      "preserved_path": "archive/coursework/public/index.html",
+      "bytes": 4209,
+      "sha256": "1af182237b20f690f3cb4f391fc14878ee619d936ab2b05ae179c01e1ae2021d",
+      "git_blob": "dd58ec88f3ce680c6039ee976d1d78c924bd8812"
+    },
+    {
+      "path": "public/meals.html",
+      "preserved_path": "archive/coursework/public/meals.html",
+      "bytes": 3443,
+      "sha256": "b4fffd66ae965f4786eebef32eb00c3014994b34d3f325311bcc4ee53fafae08",
+      "git_blob": "435d560f69a825bf02d25c000da577b088f5f8b8"
+    },
+    {
+      "path": "public/news.html",
+      "preserved_path": "archive/coursework/public/news.html",
+      "bytes": 4710,
+      "sha256": "edf9fcab68a2536dfc066ca0a954d5a4a7f1a7a0e317d9a68166cb73ca05531f",
+      "git_blob": "1639090c7d9bce6c9e103d5deeae08fa492cc94f"
+    },
+    {
+      "path": "public/rooms.html",
+      "preserved_path": "archive/coursework/public/rooms.html",
+      "bytes": 3474,
+      "sha256": "a40257078d142c7d3ebf46e54f322e8dd933871971cc0ace3a9ae2a2d664b447",
+      "git_blob": "3a252c0c80feddd6967fb5869ab3601194019e78"
+    },
+    {
+      "path": "public/travel.html",
+      "preserved_path": "archive/coursework/public/travel.html",
+      "bytes": 3991,
+      "sha256": "c63a0ad83bca063733617dff35dcfdebfd57fb0516042acdeb4c9b4f724cffd1",
+      "git_blob": "ed27571f47c0a9a05ee794d12366fee18234c434"
+    }
+  ]
+}
